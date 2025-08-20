@@ -1,0 +1,20 @@
+command for listing username and email
+    > git config --list
+
+comand for adding username
+    > git config --global user.name "username"
+
+command for adding user eamil 
+    > git config --global user.email "email"
+
+command for initilizing     > git repo
+    > git init
+
+command for  listing all untraacked file 
+    > git status
+
+command for adding all untraked files to staging area
+    > git add -A 
+
+command for add all staged files to loacl repo
+    >git commit -m "massage"
